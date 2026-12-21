@@ -74,7 +74,7 @@ jobs:
 
       - name: Update or publish release
         id: drafter
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           publish: ${{ steps.decide.outputs.publish }}
         env:
@@ -96,6 +96,6 @@ jobs:
       pull-requests: write
     steps:
       - name: Apply Labels from PR Title
-        uses: release-drafter/release-drafter/autolabeler@v7
+        uses: release-drafter/release-drafter/autolabeler@v8
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
